@@ -1,0 +1,33 @@
+# Proprietary Canon firmware dumps & logs (never commit)
+dumps/*.BIN
+dumps/*.bin
+dumps/*.FIR
+dumps/*.fir
+dumps/*.zip
+dumps/*.LOG
+dumps/*.log
+
+# Upstream source clones (recreated via ./scripts/setup_dev.sh + patches/)
+magiclantern_simplified/
+qemu-eos/
+
+# Build outputs, emulator images & local staging
+qemu-eos-build/
+roms/
+sdcard/
+smoke_test/*.o
+smoke_test/*.elf
+smoke_test/autoexec.bin
+
+# Ghidra project databases (keep ghidra/README.md and ghidra/scripts/)
+ghidra/*.gpr
+ghidra/*.rep/
+
+# General logs & temp artifacts
+*.log
+*.LOG
+*.qcow2
+*.img
+__pycache__/
+*.pyc
+.DS_Store
